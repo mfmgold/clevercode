@@ -65,9 +65,9 @@ const ALLOWED_PROJECT_IDS = new Set([
 const PROJECTS = [
   {
     "id": "warp",
-    "name": "Warp",
-    "tagline": "Fast, private file beaming for every device",
-    "description": "A pocket-size P2P file sharing app being built to move files directly between phones, tablets and laptops. It is designed for private file transfer with no accounts, no analytics and no artificial upload size cap.",
+    "name": "SendFold",
+    "tagline": "Private conversations and file sharing",
+    "description": "A peer-to-peer messaging and file-sharing app with end-to-end encryption, local history and resumable transfers.",
     "category": "Software",
     "status": "In Progress",
     "github": "https://github.com/mfmgold",
@@ -78,7 +78,7 @@ const PROJECTS = [
       { "phase": "Phase 1", "title": "Core P2P Engine & Identity", "status": "complete" },
       { "phase": "Phase 2", "title": "UI — Contacts & File Transfer", "status": "complete" },
       { "phase": "Phase 3", "title": "Push Notifications & Queue Resume", "status": "complete" },
-      { "phase": "Phase 4", "title": "Beta Release (iOS, Android, macOS, Windows, Linux)", "status": "upcoming" }
+      { "phase": "Phase 4", "title": "SendFold Preview and Cross-Platform Testing", "status": "in-progress" }
     ]
   },
   {

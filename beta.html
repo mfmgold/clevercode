@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>Warp Beta — Clever Code</title>
+  <title>SendFold Beta — Clever Code</title>
   <link rel="stylesheet" href="css/style.css" />
   <link rel="icon" type="image/x-icon" href="images/favicon.ico" />
   <style>
@@ -157,7 +157,7 @@
 
     <div class="beta-logo">
       <a href="index.html"><img src="images/logo.png" alt="Clever Code" /></a>
-      <span>/ Warp Beta</span>
+      <span>/ SendFold Beta</span>
     </div>
 
     <div class="beta-tag">
@@ -165,10 +165,11 @@
       Private Beta
     </div>
 
-    <h1>Warp Beta Testing</h1>
+    <h1>SendFold Beta Testing</h1>
     <p class="tagline">
-      Thanks for helping test Warp! This is early software shared privately with
-      a small group of testers. Your feedback is genuinely valuable.
+      SendFold is the new name for Warp. The 0.1.0 preview brings private
+      messaging and file transfers together in one conversation. Thanks for
+      helping test this early build.
     </p>
 
     <div class="disclaimer">
@@ -178,7 +179,6 @@
         <li>Not recommended for use on work or production machines.</li>
         <li>macOS may show a security warning on first open — see the instructions below.</li>
         <li>Windows may trigger SmartScreen — click "More info → Run anyway" to proceed.</li>
-        <li>Linux builds are provided as a 64-bit <strong>.tar.gz</strong> archive.</li>
         <li>Do not redistribute this build — it is for personal testing only.</li>
         <li>Your feedback helps! Please report any issues directly to Murtuza.</li>
       </ul>
@@ -187,34 +187,27 @@
     <div class="downloads">
 
       <!-- macOS -->
-      <a href="https://raw.githubusercontent.com/mfmgold/clevercode/main/downloads/Warp-macos-0.9%289%29-beta.dmg" class="dl-btn" download>
+      <a href="downloads/SendFold-macOS-0.1.0-preview-universal-2026-11-28.dmg" class="dl-btn" download>
         <div class="dl-btn__icon">🍎</div>
         <div class="dl-btn__info">
           <strong>Download for macOS</strong>
-          <span>Warp-macos-0.9(9)-beta.dmg · Apple Silicon + Intel</span>
+          <span>0.1.0 preview · Apple Silicon + Intel</span>
         </div>
         <div class="dl-btn__arrow">→</div>
       </a>
 
       <!-- Windows -->
-      <a href="https://raw.githubusercontent.com/mfmgold/clevercode/main/downloads/Warp-windows-0.9%289%29-beta.zip" class="dl-btn" download>
+      <a href="downloads/SendFold-Windows-0.1.0-preview-build1-unsigned-x64.zip" class="dl-btn" download>
         <div class="dl-btn__icon">🪟</div>
         <div class="dl-btn__info">
           <strong>Download for Windows</strong>
-          <span>Warp-windows-0.9(9)-beta.zip · Windows 10 / 11 x64</span>
+          <span>0.1.0 preview · Windows 10 / 11 x64 · Unsigned</span>
         </div>
         <div class="dl-btn__arrow">→</div>
       </a>
 
       <!-- Linux -->
-      <a href="https://raw.githubusercontent.com/mfmgold/clevercode/main/downloads/Warp-Linux-0.9.9-beta-x64.tar.gz" class="dl-btn" download>
-        <div class="dl-btn__icon">🐧</div>
-        <div class="dl-btn__info">
-          <strong>Download for Linux</strong>
-          <span>Warp-Linux-0.9.9-beta-x64.tar.gz · Linux x64</span>
-        </div>
-        <div class="dl-btn__arrow">→</div>
-      </a>
+      <p>SendFold preview downloads for Linux, iOS and Android are currently unavailable on this page.</p>
 
     </div>
 
@@ -224,24 +217,11 @@
         🍎 macOS: how to open an app from an unidentified developer
       </summary>
       <ol style="margin-top:12px;padding-left:20px;color:var(--text-2);font-size:.85rem;line-height:1.9;">
-        <li>Open the <strong>.dmg</strong> and drag Warp to your Applications folder.</li>
-        <li>Try to open Warp — macOS will block it with a warning.</li>
+        <li>Open the <strong>.dmg</strong> and drag SendFold to your Applications folder.</li>
+        <li>Open SendFold. If macOS displays a warning, continue with the steps below.</li>
         <li>Go to <strong>System Settings → Privacy &amp; Security</strong>.</li>
-        <li>Scroll down — you'll see <em>"Warp was blocked"</em> with an <strong>Open Anyway</strong> button.</li>
+        <li>Find the notice about SendFold and select <strong>Open Anyway</strong>.</li>
         <li>Click <strong>Open Anyway</strong>, then confirm in the prompt.</li>
-      </ol>
-    </details>
-
-    <!-- Linux install note -->
-    <details style="margin-bottom:24px;">
-      <summary style="cursor:pointer;color:var(--text-2);font-size:.88rem;padding:8px 0;user-select:none;">
-        🐧 Linux: how to run the beta
-      </summary>
-      <ol style="margin-top:12px;padding-left:20px;color:var(--text-2);font-size:.85rem;line-height:1.9;">
-        <li>Extract <strong>Warp-Linux-0.9.9-beta-x64.tar.gz</strong>.</li>
-        <li>Open the extracted folder and read <strong>README-FIRST.txt</strong>.</li>
-        <li>Make the runner executable with <strong>chmod +x warp</strong>.</li>
-        <li>Start Warp from that folder with <strong>./warp</strong>.</li>
       </ol>
     </details>
 
@@ -271,15 +251,5 @@
 
   </div>
 </div>
-<script>
-  // If a download file doesn't exist yet, mark that button as unavailable
-  // Update the hrefs below once you have the actual files
-  document.querySelectorAll('.dl-btn').forEach(btn => {
-    // Placeholder check — remove this block once real files are uploaded
-    if (btn.getAttribute('href').includes('Warp-beta')) {
-      // Files are real — leave as-is once uploaded
-    }
-  });
-</script>
 </body>
 </html>

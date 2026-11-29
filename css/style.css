@@ -827,7 +827,7 @@ a:hover { color: var(--white); }
   margin-bottom: 48px;
 }
 .warp-hero::after {
-  content: 'W';
+  content: 'S';
   position: absolute;
   right: -20px; top: -40px;
   font-family: var(--font-display);
@@ -853,13 +853,23 @@ a:hover { color: var(--white); }
   letter-spacing: .04em;
 }
 
-.warp-hero h2 {
+.warp-hero h3 {
   font-family: var(--font-display);
   font-size: clamp(2rem, 4vw, 3.2rem);
   color: var(--white);
   margin-bottom: 16px;
 }
 .warp-hero p { color: var(--text-2); font-size: 1.05rem; line-height: 1.8; max-width: 540px; }
+
+.sendfold-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+  gap: 24px;
+  margin-top: 40px;
+}
+.sendfold-gallery img { width: 100%; border: 1px solid var(--border); border-radius: var(--radius); }
+.sendfold-gallery img[src$="/mobile.png"] { width: auto; max-height: 360px; margin-inline: auto; }
+.sendfold-gallery figcaption { margin-top: 8px; color: var(--text-2); font-size: .9rem; }
 
 .warp-features {
   display: grid;
